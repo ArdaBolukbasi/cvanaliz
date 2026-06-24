@@ -33,7 +33,7 @@ generation_config = {
 
 model = genai.GenerativeModel(
 
-    model_name="models/Gemini 3.1 Flash Lite",
+    model_name="models/gemini-1.5-flash",
 
     generation_config=generation_config
 
