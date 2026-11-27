@@ -19,7 +19,7 @@
   </p>
 
   <a href="https://cvanaliz.com.tr" target="_blank">
-    <img src="static/screenshot.jpg" alt="Live Demo" width="34%" />
+    <img src="static/screenshot.png" alt="Live Demo" width="34%" />
   </a>
 </div>
 </div>
